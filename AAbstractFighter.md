@@ -1,4 +1,5 @@
-AAbstractFighter is the code class that encapsulates the functionality of a generic fighter for this game.  There is also the AbstractFighter_BP class, which is an extension to allow blueprint modification.  All fighters should inherit from the blueprint class.
+AAbstractFighter is the code class that encapsulates the functionality of a generic fighter for this game.
+There is also the [AbstractFighter_BP](https://github.com/axandros/MGGJ4/wiki/Abstract-Fighter-(Blueprint)) class, which is an extension to allow blueprint modification.  All fighters should inherit from the blueprint class.
 
 # Public
 ## Methods
